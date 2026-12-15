@@ -24,6 +24,6 @@ Fixes, improvements and new mods are welcome. See [CONTRIBUTING.md](CONTRIBUTING
 
 These mods build on other people's work. Each mod's page names the original author and links to the original mod, and their terms still apply, so check them before reusing anything. There is no repo-wide license for that reason.
 
-If you made one of the originals and want something changed or removed, please open an issue.
+If you made one of the originals and want something changed or removed, please open an issue. These are changes that i asked and werent done so thats why i took upon myself to do it, but i can always removed it solicited from the original authors.
 
 This is a fan project. It is not affiliated with Capcom. Resident Evil and its assets belong to Capcom.
