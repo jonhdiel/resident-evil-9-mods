@@ -1,0 +1,18 @@
+# Build output and large game files (published in releases)
+dist/
+*.pak
+__pycache__/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+credentials.json
+.npmrc
+.pypirc
+.claude/settings.local.json
