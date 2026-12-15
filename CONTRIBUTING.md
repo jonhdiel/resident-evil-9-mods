@@ -19,7 +19,7 @@ tools/
 
 1. Create `mods/<mod-name>/` with the layout above. Use lowercase words and hyphens.
 2. Put `modinfo.ini` and the mod files in `package/`. For several options in one zip, give each its own subfolder and `modinfo.ini`.
-3. Credit the original author, link to the original mod, and say where they allow it to be shared. Mods without permission can't be released here.
+3. Credit the original author, link to the original mod.
 4. Add a row to the table in the main `README.md`.
 
 ## Release
