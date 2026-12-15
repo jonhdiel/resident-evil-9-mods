@@ -13,7 +13,7 @@ tools/
   build.py        makes the zip
 ```
 
-`.pak` files are too big for git, so they are ignored. Get them from the mod's release zip and put them back in `package/` before you build.
+`.pak` files are too big for git, so they are ignored. Get them from the mod's zip in the latest release and put them back in `package/` before you build.
 
 ## Add a mod
 
@@ -24,11 +24,14 @@ tools/
 
 ## Release
 
-1. Update `version` in `mod.json` and in each `modinfo.ini`.
-2. Run `python tools/build.py <mod-name>`. The zip is saved in `dist/`.
-3. Test the zip in the game.
-4. Publish it with its own tag, so every mod keeps separate versions:
+Every release holds the zips of all the mods, including the ones that didn't change.
+
+1. For each mod you changed, update `version` in `mod.json` and in each `modinfo.ini`.
+2. Run `python tools/build.py <mod-name>` for every mod. The zips are saved in `dist/`.
+3. Test the changed zips in the game.
+4. Update the download links in the main `README.md` and in each mod's `README.md`.
+5. Publish one release with the current zip of each mod:
 
 ```
-gh release create <mod-name>-v1.1 dist/<mod-name>-v1.1.zip --title "<Mod Name> v1.1"
+gh release create v1.1 <zip of each mod> --title "Resident Evil 9 Mods v1.1"
 ```

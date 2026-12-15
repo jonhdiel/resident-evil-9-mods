@@ -2,7 +2,7 @@
 
 ![Outfits Only Unlocker](images/header.png)
 
-**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/outfits-only-unlocker-v1.0)**
+**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/download/v1.0/outfits-only-unlocker-v1.0.zip)**
 
 Unlocks the base-game outfits for Leon and Grace, and nothing else. It is a cut-down version of Bonus Content Unlocker for people who want the outfits but still want to earn everything else.
 

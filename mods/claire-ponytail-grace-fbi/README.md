@@ -2,7 +2,7 @@
 
 ![Claire Ponytail for Grace FBI](images/header.png)
 
-**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/claire-ponytail-grace-fbi-v1.0)**
+**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/download/v1.0/claire-ponytail-grace-fbi-v1.0.zip)**
 
 Puts Claire's ponytail on Grace's **FBI outfit**, and works with the game's **Hair Strands setting on or off**.
 

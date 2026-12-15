@@ -2,7 +2,7 @@
 
 ![Grace FBI Goth Outfit](images/header.png)
 
-**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/grace-fbi-goth-outfit-v1.0)**
+**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/download/v1.0/grace-fbi-goth-outfit-v1.0.zip)**
 
 Moves the XRX CombatWear outfit and Goth Makeup to Grace's **FBI outfit**, so you don't need the DLC Noir outfit to use them. Also includes an option to remove her glasses.
 
