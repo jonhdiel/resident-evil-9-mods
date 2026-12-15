@@ -5,8 +5,8 @@ Mods for Resident Evil Requiem (RE9). Each mod has its own folder and its own do
 | Mod | What it does | Based on | Status |
 |---|---|---|---|
 | [Outfits Only Unlocker](mods/outfits-only-unlocker/) | Unlocks the base-game Leon and Grace outfits. No DLC, nothing else. | [Bonus Content Unlocker](https://www.nexusmods.com/residentevilrequiem/mods/55) by WuhanBiohazard | [Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/outfits-only-unlocker-v1.0) |
-| [Grace FBI Goth Outfit](mods/grace-fbi-goth-outfit/) | XRX CombatWear, Goth Makeup and a no-glasses option for the FBI outfit. | [Grace XRX Combat Wear](https://www.nexusmods.com/residentevilrequiem/mods/817) by EzioMaverick | Permission not confirmed yet |
-| [Claire Ponytail for Grace FBI](mods/claire-ponytail-grace-fbi/) | Claire's ponytail on the FBI outfit, with Hair Strands on or off. | [Claire Ponytail To Grace](https://www.nexusmods.com/residentevilrequiem/mods/515) by Angeltitilxyz | Permission not confirmed yet |
+| [Grace FBI Goth Outfit](mods/grace-fbi-goth-outfit/) | XRX CombatWear, Goth Makeup and a no-glasses option for the FBI outfit. | [Grace XRX Combat Wear](https://www.nexusmods.com/residentevilrequiem/mods/817) by EzioMaverick | [Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/grace-fbi-goth-outfit-v1.0) |
+| [Claire Ponytail for Grace FBI](mods/claire-ponytail-grace-fbi/) | Claire's ponytail on the FBI outfit, with Hair Strands on or off. | [Claire Ponytail To Grace](https://www.nexusmods.com/residentevilrequiem/mods/515) by Angeltitilxyz | [Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/claire-ponytail-grace-fbi-v1.0) |
 
 ## Install
 

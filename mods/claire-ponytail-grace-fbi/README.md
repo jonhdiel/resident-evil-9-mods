@@ -2,7 +2,7 @@
 
 ![Claire Ponytail for Grace FBI](images/header.png)
 
-**Not released yet:** permission from the original author is not confirmed yet.
+**[Download](https://github.com/jonhdiel/resident-evil-9-mods/releases/tag/claire-ponytail-grace-fbi-v1.0)**
 
 Puts Claire's ponytail on Grace's **FBI outfit**, and works with the game's **Hair Strands setting on or off**.
 
@@ -29,3 +29,7 @@ You need the FBI outfit unlocked in your game. Use only one hair mod for this ou
 ## Credits
 
 Original ponytail mod by **Angeltitilxyz**: [Claire Ponytail To Grace](https://www.nexusmods.com/residentevilrequiem/mods/515). This version adapts it to the FBI outfit and adds Hair Strands support, new bones and physics.
+
+### Permission
+
+The [original mod page](https://www.nexusmods.com/residentevilrequiem/mods/515) allows sharing on other sites, modified versions and reuse of its assets, as long as Angeltitilxyz is credited. Its assets can't be used in anything that is sold. The same terms apply to this version.
